@@ -4,8 +4,77 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>お問い合わせフォーム</title>
+    <link rel="stylesheet" href="test.css">
 </head>
 <body>
-
+    <header>
+        <h2>世界一甘いお店</h2>
+    </header>
+    <div class="container">
+        <nav>
+            <ul>
+                <li><a href="https://www.lisblanc.com/">トップ</a></li>
+                <li><a href="#">新着情報</a></li>
+                <li><a href="https://www.lisblanc.com/?page_id=269">おすすめのスイーツ</a></li>
+                <li><a href="#">お問い合わせ</a></li>
+            </ul>
+        </nav>
+        <main>
+            <table>
+                <tr>
+                    <td>お名前</td>
+                    <td><input type="text" name="name" id="name"></td>
+                </tr>
+                <tr>
+                    <td>お近くのお店</td>
+                    <td>
+                        <select name="shop" id="shop">
+                            <option value="area1">北海道・東北</option>
+                            <option value="area2">関東</option>
+                            <option value="area3">中部</option>
+                            <option value="area4">関西</option>
+                            <option value="area5">中国・四国</option>
+                            <option value="area6">九州・沖縄</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>電話</td>
+                    <td><input type="number" name="phone" id="phone"></td>
+                </tr>
+                <tr>
+                    <td>電話番号</td>
+                    <td><input type="number" name="phone-number" id="phone-number"></td>
+                </tr>
+                <tr>
+                    <td>メールアドレス</td>
+                    <td><input type="email" name="email" id="email"></td>
+                </tr>
+                <tr>
+                    <td>お問い合わせ種別</td>
+                    <td>
+                        <input type="radio" name="about" id="about_products">
+                        <label for="about_products">商品について</label>
+                        <input type="radio" name="about" id="about_employee">
+                        <label for="about_employee">従業員について</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>お問い合わせ内容</td>
+                    <td>
+                        <textarea
+                            name="question"
+                            id="question"
+                            cols="30"
+                            rows="5"
+                            placeholder="詳細を入力してください"
+                        ></textarea>
+                    </td>
+                </tr>
+            </table>
+            <button type="submit">送信</button>
+        </main>
+    </div>
+    <footer></footer>
 </body>
 </html>
